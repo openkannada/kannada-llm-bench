@@ -131,7 +131,6 @@ uv run ruff check . && uv run ruff format --check .
 
 - [kannadi](https://github.com/openkannada/kannadi): the transliteration and orthography answer keys.
 - [kannada-spell](https://github.com/openkannada/kannada-spell): the noun and verb paradigms behind the grammar items.
-- [kannada-test-corpus](https://github.com/openkannada/kannada-test-corpus): every Kannada test set across Open Kannada, with source and license.
 - [openkannada.org/ai-benchmark](https://openkannada.org/ai-benchmark/): the token tax on the site.
 
 ## License
